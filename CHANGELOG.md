@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 (2026-11-28)
+
+Republished on cajeta v0.55.0, with its dev.cajeta dependencies at their v0.55.0 cuts. No API changes.
+
 ## 0.2.0
 
 On `dev.cajeta.cloud` 0.6.0, whose memory drivers are now `memory` components, and `dev.cajeta.cloud.s3` 0.1.1, whose stores keep their transport. Every R2 store from 0.1.0 read a freed transport on its first request.
